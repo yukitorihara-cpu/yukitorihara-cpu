@@ -1,16 +1,14 @@
-## Hi there 👋
+## 👋 鳥原 佑生（Yuki Torihara）
 
-<!--
-**yukitorihara-cpu/yukitorihara-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+株式会社GENOVAで、医療機関向けAI電話「NOMOCa-AI Call」のプロダクトマネージャー（PdM）をしています。
 
-Here are some ideas to get you started:
+### 🛠 やっていること
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- NOMOCa-AI Callのプロダクト企画・改善
+- 予約システムなど外部サービスとの連携推進
+- 営業・マーケティング資料やプレゼンの制作
+- AIツールを使った業務効率化
+
+### 🔗 Links
+
+- 株式会社GENOVA：https://genova.co.jp/
